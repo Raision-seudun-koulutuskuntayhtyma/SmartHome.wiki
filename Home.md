@@ -35,4 +35,10 @@ Asiakas haluaa, että sovelluksella on seuraavat perusominaisuudet:
 5. Sovelluksen pitää kerätä historiatiedot lämpötilasta, tuulesta ja sähkön tuntihinnasta ja niitä pitää voida selata.
 6. Sovelluksen kohderyhmään kuuluvat eri ikäiset käyttäjät. Sitä ei ole lähtökohtaisesti suunniteltu diginatiiveille, vaan oletetaan, että käyttäjät eivät esim. tunne älylaitteissa käytettäviä eleitä. Niille voidaan rakentaa tuki, mutta sovellusta on voitava käyttää myös pelkkien painikkeiden avulla.
  
+# Resursseja
 
+| Linkki | Sisältö |
+|---|---|
+[https://www.figma.com/](https://www.figma.com/) | Figma web-luonnosten ja prototyyppien tekemiseen tarkoitettu työkalu
+[https://www.pexels.com/fi-fi/](https://www.pexels.com/fi-fi/) | Kuvapankki
+[https://pixabay.com/](https://pixabay.com/) | Kuvapankki
