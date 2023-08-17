@@ -1,0 +1,39 @@
+# Projektirymät ja repositoriot
+
+
+Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä
+-- | -- | -- | --
+Cecilia   Hansumäe | 1 |   |  
+Maria Rantanen | 1 |   |  
+Sonja   Hälikkä | 1 |   |  
+Antti Kaski | 1 |   |  
+Karoliina   Bollström | 2 |   |  
+Petteri Rauhala | 2 |   |  
+Dildora   Babaerova | 2 |   |  
+Niko Kemppainen | 2 |   |  
+Timo   Kuukka | 3 |   |  
+Jukka Prami | 3 |   |  
+Sandro   Wüthrich | 3 |   |  
+Inka Niemelä | 3 |   |  
+Pyry   Rousku | 4 |   |  
+Joonas Pitkänen | 4 |   |  
+Hasan   basri Uysal | 4 |   |  
+Eero Leppälehto | 4 |   |  
+Ben   Lindström | 5 |   |  
+Patrick Lindström | 5 |   |  
+Jouni   Kiiskilä | 5 |   |  
+Sharmila Yadav | 5 |   |  
+Anni   Kulmanen | 6 |   |  
+Victoria Lindström | 6 |   |  
+Jari   Laine | 6 |   |  
+Janne Lehtinen | 6 |   |  
+Jani   Leveä-Aho | 7 |   |  
+Verneri Lähteenoja | 7 |   |  
+Aleksanteri   Lohja | 7 |   |  
+Mika Vainio | Ope |   |  
+
+
+
+</body>
+
+</html>
