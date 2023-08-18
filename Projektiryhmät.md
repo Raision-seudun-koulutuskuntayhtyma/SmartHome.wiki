@@ -15,7 +15,7 @@ Timo   Kuukka | 3 |   |  
 Jukka Prami | 3 |   |  
 Sandro   Wüthrich | 3 |   | x | https://discord.gg/wHSSTR2d
 Inka Niemelä | 3 |   |  
-Pyry   Rousku | 4 |   |  
+Pyry   Rousku | 4 |   |   | https://discord.gg/wAVSFbnN
 Joonas Pitkänen | 4 |   |  
 Hasan   basri Uysal | 4 |   |    
 Ben   Lindström | 5 |   |  
