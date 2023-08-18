@@ -3,11 +3,11 @@
 
 Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä | Discord-linkki
 -- | -- | -- | -- | --
-Cecilia   Hansumäe | 1 |   | x
+Cecilia   Hansumäe | 1 |   | x | https://discord.gg/FSM5GuAs
 Maria Rantanen | 1 |   |  
 Sonja   Hälikkä | 1 |   |  
 Antti Kaski | 1 |   |  
-Karoliina   Bollström | 2 |  | x
+Karoliina   Bollström | 2 |  | x | https://discord.gg/3qjaxdfE
 Petteri Rauhala | 2 |   |  
 Dildora   Babaerova | 2 |   |  
 Niko Kemppainen | 2 |   |  
@@ -24,7 +24,7 @@ Jouni   Kiiskilä | 5 |   |  
 Sharmila Yadav | 5 |   |  
 Victoria Lindström | 6 |   |  
 Jari   Laine | 6 |   |  
-Janne Lehtinen | 6 |   |  
+Janne Lehtinen | 6 |  | x | https://discord.gg/QFRmkhbVb
 Jani   Leveä-Aho | 7 |   |  | https://discord.gg/tn46TprNUn 
 Verneri Lähteenoja | 7 |   |  
 Aleksanteri   Lohja | 7 |   |  
