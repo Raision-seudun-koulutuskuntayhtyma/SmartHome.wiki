@@ -25,7 +25,7 @@ Sharmila Yadav | 5 |   |  
 Victoria Lindström | 6 |   |  
 Jari   Laine | 6 |   |  
 Janne Lehtinen | 6 |   |  
-Jani   Leveä-Aho | 7 |   |  
+Jani   Leveä-Aho | 7 |   | https://discord.gg/tn46TprNUn 
 Verneri Lähteenoja | 7 |   |  
 Aleksanteri   Lohja | 7 |   |  
 Mika Vainio | Ope |   |  
