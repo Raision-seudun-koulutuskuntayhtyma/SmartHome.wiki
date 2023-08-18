@@ -1,8 +1,8 @@
 # Projektirymät ja repositoriot
 
 
-Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä
--- | -- | -- | --
+Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä | Discord-linkki
+-- | -- | -- | -- | --
 Cecilia   Hansumäe | 1 |   | x
 Maria Rantanen | 1 |   |  
 Sonja   Hälikkä | 1 |   |  
@@ -19,7 +19,7 @@ Pyry   Rousku | 4 |   |  
 Joonas Pitkänen | 4 |   |  
 Hasan   basri Uysal | 4 |   |    
 Ben   Lindström | 5 |   |  
-Patrick Lindström | 5 |  | x
+Patrick Lindström | 5 |  | x | https://discord.gg/yMpJ7nDbjE
 Jouni   Kiiskilä | 5 |   |  
 Sharmila Yadav | 5 |   |  
 Victoria Lindström | 6 |   |  
