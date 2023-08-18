@@ -13,7 +13,7 @@ Dildora   Babaerova | 2 |   |  
 Niko Kemppainen | 2 |   |  
 Timo   Kuukka | 3 |   |  
 Jukka Prami | 3 |   |  
-Sandro   Wüthrich | 3 |   | x
+Sandro   Wüthrich | 3 |   | x | https://discord.gg/wHSSTR2d
 Inka Niemelä | 3 |   |  
 Pyry   Rousku | 4 |   |  
 Joonas Pitkänen | 4 |   |  
