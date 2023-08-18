@@ -3,27 +3,25 @@
 
 Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä
 -- | -- | -- | --
-Cecilia   Hansumäe | 1 |   |  
+Cecilia   Hansumäe | 1 |   | x
 Maria Rantanen | 1 |   |  
 Sonja   Hälikkä | 1 |   |  
 Antti Kaski | 1 |   |  
-Karoliina   Bollström | 2 |   |  
+Karoliina   Bollström | 2 |  | x
 Petteri Rauhala | 2 |   |  
 Dildora   Babaerova | 2 |   |  
 Niko Kemppainen | 2 |   |  
 Timo   Kuukka | 3 |   |  
 Jukka Prami | 3 |   |  
-Sandro   Wüthrich | 3 |   |  
+Sandro   Wüthrich | 3 |   | x
 Inka Niemelä | 3 |   |  
 Pyry   Rousku | 4 |   |  
 Joonas Pitkänen | 4 |   |  
-Hasan   basri Uysal | 4 |   |  
-Eero Leppälehto | 4 |   |  
+Hasan   basri Uysal | 4 |   |    
 Ben   Lindström | 5 |   |  
 Patrick Lindström | 5 |  | x
 Jouni   Kiiskilä | 5 |   |  
 Sharmila Yadav | 5 |   |  
-Anni   Kulmanen | 6 |   |  
 Victoria Lindström | 6 |   |  
 Jari   Laine | 6 |   |  
 Janne Lehtinen | 6 |   |  
