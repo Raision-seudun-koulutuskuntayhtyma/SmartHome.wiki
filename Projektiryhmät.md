@@ -20,7 +20,7 @@ Joonas Pitkänen | 4 |   |  
 Hasan   basri Uysal | 4 |   |  
 Eero Leppälehto | 4 |   |  
 Ben   Lindström | 5 |   |  
-Patrick Lindström | 5 |   |  
+Patrick Lindström | 5 |  | x
 Jouni   Kiiskilä | 5 |   |  
 Sharmila Yadav | 5 |   |  
 Anni   Kulmanen | 6 |   |  
