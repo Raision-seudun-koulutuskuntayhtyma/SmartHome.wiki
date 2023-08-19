@@ -34,6 +34,8 @@ Asiakas haluaa, että sovelluksella on seuraavat perusominaisuudet:
 4. Käyttäjän on voitava määritellä itse sähkönhinnan "kipuraja", jonka ylimenevien tuntien pitää erottua selkeästi
 5. Sovelluksen pitää kerätä historiatiedot lämpötilasta, tuulesta ja sähkön tuntihinnasta ja niitä pitää voida selata.
 6. Sovelluksen kohderyhmään kuuluvat eri ikäiset käyttäjät. Sitä ei ole lähtökohtaisesti suunniteltu diginatiiveille, vaan oletetaan, että käyttäjät eivät esim. tunne älylaitteissa käytettäviä eleitä. Niille voidaan rakentaa tuki, mutta sovellusta on voitava käyttää myös pelkkien painikkeiden avulla.
+
+[Figma-luonnoksesta](https://www.figma.com/file/xLAfRpTZBvHShH7PBqFaTn/S%C3%A4hk%C3%B6vahti?type=design&node-id=12%3A12&mode=design&t=XzHCWhxpzKQfmGUY-1) ilmenee asiakkaan alustavia ajatuksia siitä, miltä käyttöliittymä näyttäisi puhelimen näytöltä.
  
 # Resursseja
 
