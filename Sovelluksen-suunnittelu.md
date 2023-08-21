@@ -30,7 +30,7 @@ Kun valitaan useampia piirrosobjekteja, saadaan näkyviin dynaamiset painikkeet:
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/25879243-fc20-4aaa-9430-a5be4a08506d)
 
 1. Uuden osion luonti valinnasta,
-2. Uuden komponentin luonti valinnasta,
+2. Uuden komponentin tai komponenttikokoelman luonti valinnasta,
 3. Valinnan käyttö maskina ja
 4. Elementtien yhdistäminen ja erottaminen (Joukko-opilliset operaatiot).
 
