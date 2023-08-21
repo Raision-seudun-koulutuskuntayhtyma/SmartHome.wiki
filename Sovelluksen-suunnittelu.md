@@ -35,3 +35,10 @@ Kun valitaan useampia piirrosobjekteja, saadaan näkyviin dynaamiset painikkeet:
 4. Elementtien yhdistäminen ja erottaminen (Joukko-opilliset operaatiot).
 
 Valikosta löytyvät sovelluksen pikanäppäinkomennot. `VAIHTO` + `ALT` -näppäinyhdistelmälla voi muuntaa valitut elementit kehtykseksi **Auto Layout**-ominaisuutta hyödyntäen. Muut pikatoiminnot löytyvät hiiren 2-painikkeen avulla tai valikoista. `ALT` mahdollistaa elementin kopioimisen hiirellä vetämällä. `VAIHTO` näppäin lukitsee leveys-korkeus-suhteen piirrettäessä tai elementin kokoa muutettaessa.
+
+Yleensä sovellus suunnitellaan piirtämällä laitteen näytön kokoisia kehyksiä ja sijoittamalla niiden sisään toisia kehyksiä, osoita ja elementtejä.
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/06a69ff1-858e-462b-9d5e-f2bcc59fb3d6)
+
+Kuvassa on iPhone-näyttö, johon on sijoitettu painike, joka koostuu suorakulmiosta, kuvakkeesta ja tekstistä. Painikkeen voi tallentaa komponenttipainikkeen avulla komponentiksi, jotka löytyvät hakemistoikkunan `Assets`-välilehdeltä.
+
