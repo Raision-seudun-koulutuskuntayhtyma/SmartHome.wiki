@@ -7,6 +7,8 @@ Figman käyttöliittymä näyttää seuraavalta:
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/44394fc0-cba8-44f6-aab3-c1e96a5d1cd5)
 
-1) Painikevalikko, josta löytyvät keskeiset piirtotyökalut, 2) Navigointi, josta valitaan muokattava piirrosobjekti, 3) Piirtotila ja 4) piirrosobjetkin ominaisuudet tai prototyypin toimintojen määrittely.
+1) Painikevalikko, josta löytyvät keskeiset piirtotyökalut, 2) Navigointi, josta valitaan muokattava piirrosobjekti, 3) Piirtotila ja 4) piirrosobjetkin ominaisuudet tai prototyypin toimintojen määrittely. Navigointi-ikkunassa voidaan luoda sivuja, joihin voi sijoittaa erilaisia resursseja, kuten kuvakkeita tai valmiiksi rakennettuja komponentteja. Sivuja voi käyttää myös saman sovelluksen eri laitteille tarkoitettujen näkymien esittämiseen. Voit esim. luoda sivun puhelinta varten ja toisen sivun tablettitietokonetta varten. Layers-näkymässä ovat kaikki piirretyt objektit sivuittain esitettynä. Sovelluksen ikkunat luodaan kehyksinä (frame), joiden sisälle piirretään käyttöliittymän elementit . Niitä voidaan ryhmitellä omiksi kehyksikseen varsinaisen ikkunan sisälle. 
 
-![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/e71bb989-1d2c-4f96-b02b-95daaa07a917)
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/25879243-fc20-4aaa-9430-a5be4a08506d)
+
+
