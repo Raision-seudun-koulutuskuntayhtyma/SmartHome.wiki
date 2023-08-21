@@ -42,3 +42,6 @@ Yleensä sovellus suunnitellaan piirtämällä laitteen näytön kokoisia kehyks
 
 Kuvassa on iPhone-näyttö, johon on sijoitettu painike, joka koostuu suorakulmiosta, kuvakkeesta ja tekstistä. Painikkeen voi tallentaa komponenttipainikkeen avulla komponentiksi, jotka löytyvät hakemistoikkunan `Assets`-välilehdeltä.
 
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/a6022c5e-5034-4990-8d5e-c914b733392f)
+
+
