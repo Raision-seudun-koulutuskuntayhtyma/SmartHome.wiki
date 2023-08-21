@@ -7,14 +7,14 @@ Figman käyttöliittymä näyttää seuraavalta:
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/44394fc0-cba8-44f6-aab3-c1e96a5d1cd5)
 
-1) Painikevalikko, josta löytyvät keskeiset piirtotyökalut, 2) Navigointi, josta valitaan muokattava piirrosobjekti, 3) Piirtotila ja 4) piirrosobjetkin ominaisuudet tai prototyypin toimintojen määrittely. Navigointi-ikkunassa voidaan luoda sivuja, joihin voi sijoittaa erilaisia resursseja, kuten kuvakkeita tai valmiiksi rakennettuja komponentteja. Sivuja voi käyttää myös saman sovelluksen eri laitteille tarkoitettujen näkymien esittämiseen. Voit esim. luoda sivun puhelinta varten ja toisen sivun tablettitietokonetta varten. Layers-näkymässä ovat kaikki piirretyt objektit sivuittain esitettynä. Sovelluksen ikkunat luodaan kehyksinä (frame), joiden sisälle piirretään käyttöliittymän elementit . Niitä voidaan ryhmitellä omiksi kehyksikseen varsinaisen ikkunan sisälle. Piirtäminen tapahtuu painikevalikon työkalujen avulla:
+1. Painikevalikko, josta löytyvät keskeiset piirtotyökalut, 2. Navigointi, josta valitaan muokattava piirrosobjekti, 3. Piirtotila ja 4. Piirrosobjetkin ominaisuudet tai prototyypin toimintojen määrittely. Navigointi-ikkunassa voidaan luoda sivuja, joihin voi sijoittaa erilaisia resursseja, kuten kuvakkeita tai valmiiksi rakennettuja komponentteja. Sivuja voi käyttää myös saman sovelluksen eri laitteille tarkoitettujen näkymien esittämiseen. Voit esim. luoda sivun puhelinta varten ja toisen sivun tablettitietokonetta varten. Layers-näkymässä ovat kaikki piirretyt objektit sivuittain esitettynä. Sovelluksen ikkunat luodaan kehyksinä (frame), joiden sisälle piirretään käyttöliittymän elementit . Niitä voidaan ryhmitellä omiksi kehyksikseen varsinaisen ikkunan sisälle. Piirtäminen tapahtuu painikevalikon työkalujen avulla:
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/5ee9eba5-6f09-4d4e-b533-0a4adb3e1a7c)
 
-1) Figman valikoiden avaus, 2) Valintatyökalut, 3)Kehys-/osio-/viipalointityökalu, 4)Perusmuodot, 5)Bezier- ja vapaapiirto, 6) Tekstitys, 7) Resurssien lisäys, 8) Panonrointi ja 9) Kommentoiti. Kun valitaan useampia piirrosobjekteja, saadaan näkyviin dynaamiset painikkeet:
+1. Figman valikoiden avaus, 2. Valintatyökalut, 3. Kehys-/osio-/viipalointityökalu, 4. Perusmuodot, 5. Bezier- ja vapaapiirto, 6. Tekstitys, 7. Resurssien lisäys, 8. Panonrointi ja 9. Kommentointi. Kun valitaan useampia piirrosobjekteja, saadaan näkyviin dynaamiset painikkeet:
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/25879243-fc20-4aaa-9430-a5be4a08506d)
 
-1) Uuden osion luonti valinnasta, 2) Uuden komponentin luonti valinnasta, 3) Valinnan käyttö maskina ja 4) Elementtien yhdistäminen ja erottaminen (Joukko-opilliset operaatiot).
+1. Uuden osion luonti valinnasta, 2. Uuden komponentin luonti valinnasta, 3. Valinnan käyttö maskina ja 4. Elementtien yhdistäminen ja erottaminen (Joukko-opilliset operaatiot).
 
 Valikosta löytyvät sovelluksen pikanäppäinkomennot. `VAIHTO` + `ALT` -näppäinyhdistelmälla voi muuntaa valitut elementit kehtykseksi **Auto Layout**-ominaisuutta hyödyntämällä. Muut toiminnot löytyvät hiiren 2-painikkeen avulla tai valikoista. `ALT` mahdollistaa elementin kopioimisen hiirellä vetämällä. `VAIHTO` näppäin lukitsee leveys-korkeus-suhteen piirrettäessä tai elementin kokoa muutettaessa.
