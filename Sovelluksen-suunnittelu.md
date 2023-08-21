@@ -16,3 +16,5 @@ Figman käyttöliittymä näyttää seuraavalta:
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/25879243-fc20-4aaa-9430-a5be4a08506d)
 
 1) Uuden osion luonti valinnasta, 2) Uuden komponentin luonti valinnasta, 3) Valinnan käyttö maskina ja 4) Elementtien yhdistäminen ja erottaminen (Joukko-opilliset operaatiot).
+
+Valikosta löytyvät sovelluksen pikanäppäinkomennot. `VAIHTO` + `ALT` -näppäinyhdistelmälla voi muuntaa valitut elementit kehtykseksi **Auto Layout**-ominaisuutta hyödyntämällä. Muut toiminnot löytyvät hiiren 2-painikkeen avulla tai valikoista. `ALT` mahdollistaa elementin kopioimisen hiirellä vetämällä. `VAIHTO` näppäin lukitsee leveys-korkeus-suhteen piirrettäessä tai elementin kokoa muutettaessa.
