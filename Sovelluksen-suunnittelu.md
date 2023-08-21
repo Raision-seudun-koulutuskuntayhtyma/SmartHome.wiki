@@ -7,3 +7,6 @@ Figman käyttöliittymä näyttää seuraavalta:
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/44394fc0-cba8-44f6-aab3-c1e96a5d1cd5)
 
+1) Painikevalikko, josta löytyvät keskeiset piirtotyökalut, 2) Navigointi, josta valitaan muokattava piirrosobjekti, 3) Piirtotila ja 4) piirrosobjetkin ominaisuudet tai prototyypin toimintojen määrittely.
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/e71bb989-1d2c-4f96-b02b-95daaa07a917)
