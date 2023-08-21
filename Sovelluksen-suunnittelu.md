@@ -2,3 +2,8 @@ _Sovelluksen suunnittelu pitää sisällään useita osa-alueita: käyttöliitty
 
 # Design
 Käyttöliittymän suunnittelusta käytetään usein termiä **UI design**. Harjoituksessa luodaan hahmotelma (mockup) ja prototyyppi, joiden avulla tulevan ohjelman käyttöliittymää ja toimintoja voidaan esitellä asiakkaalle. `Figma` on työkalu, joka on tarkoitettu käyttöliittymien suunnitteluun ja prototyyppien rakentamiseen.
+## Figma
+Figman käyttöliittymä näyttää seuraavalta:
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/44394fc0-cba8-44f6-aab3-c1e96a5d1cd5)
+
