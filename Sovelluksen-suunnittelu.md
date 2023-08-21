@@ -34,4 +34,4 @@ Kun valitaan useampia piirrosobjekteja, saadaan näkyviin dynaamiset painikkeet:
 3. Valinnan käyttö maskina ja
 4. Elementtien yhdistäminen ja erottaminen (Joukko-opilliset operaatiot).
 
-Valikosta löytyvät sovelluksen pikanäppäinkomennot. `VAIHTO` + `ALT` -näppäinyhdistelmälla voi muuntaa valitut elementit kehtykseksi **Auto Layout**-ominaisuutta hyödyntämällä. Muut toiminnot löytyvät hiiren 2-painikkeen avulla tai valikoista. `ALT` mahdollistaa elementin kopioimisen hiirellä vetämällä. `VAIHTO` näppäin lukitsee leveys-korkeus-suhteen piirrettäessä tai elementin kokoa muutettaessa.
+Valikosta löytyvät sovelluksen pikanäppäinkomennot. `VAIHTO` + `ALT` -näppäinyhdistelmälla voi muuntaa valitut elementit kehtykseksi **Auto Layout**-ominaisuutta hyödyntäen. Muut pikatoiminnot löytyvät hiiren 2-painikkeen avulla tai valikoista. `ALT` mahdollistaa elementin kopioimisen hiirellä vetämällä. `VAIHTO` näppäin lukitsee leveys-korkeus-suhteen piirrettäessä tai elementin kokoa muutettaessa.
