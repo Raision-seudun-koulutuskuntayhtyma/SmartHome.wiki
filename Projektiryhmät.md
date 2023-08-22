@@ -7,7 +7,7 @@ Cecilia   Hansumäe | 1 |   | x | https://discord.gg/FSM5GuAs
 Maria Rantanen | 1 |   |  
 Sonja   Hälikkä | 1 |   |  
 Antti Kaski | 1 |   |
-Milla Huotari | | |  
+Milla Huotari | 1 | |  
 Karoliina   Bollström | 2 |  | x | https://discord.gg/3qjaxdfE
 Petteri Rauhala | 2 |   |  
 Dildora   Babaerova | 2 |   |  
