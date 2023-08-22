@@ -17,12 +17,14 @@ Sandro   Wüthrich | 3 |   | x | https://discord.gg/wHSSTR2d
 Inka Niemelä | 3 |   |  
 Pyry   Rousku | 4 |   |   | https://discord.gg/wAVSFbnN
 Joonas Pitkänen | 4 |   |  
-Hasan   basri Uysal | 4 |   |    
+Hasan   basri Uysal | 4 |   | 
+Niko Koskinen | | |   
 Ben   Lindström | 5 |   |  
 Patrick Lindström | 5 |  | x | https://discord.gg/yMpJ7nDbjE
 Jouni   Kiiskilä | 5 |   |  
 Sharmila Yadav | 5 |   |  
 Victoria Lindström | 6 |   |  
+Riku Lehtonen | 6 |   |
 Jari   Laine | 6 |   |  
 Janne Lehtinen | 6 |  | x | https://discord.gg/QFRmkhbVb
 Jani   Leveä-Aho | 4 |   | 
