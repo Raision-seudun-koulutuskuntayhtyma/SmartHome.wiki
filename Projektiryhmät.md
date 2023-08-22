@@ -8,13 +8,13 @@ Maria Rantanen | 1 |   |  
 Sonja   Hälikkä | 1 |   |  
 Antti Kaski | 1 |   |
 Milla Huotari | 1 | |  
-Karoliina   Bollström | 2 |  | x | https://discord.gg/3qjaxdfE
+Karoliina   Bollström | 2 | https://github.com/KaroliinaaB/Team2HomeApp | x | https://discord.gg/3qjaxdfE
 Petteri Rauhala | 2 |   |  
 Dildora   Babaerova | 2 |   |  
 Niko Kemppainen | 2 |   |  
 Timo   Kuukka | 3 |   |  
 Jukka Prami | 3 |   |  
-Sandro   Wüthrich | 3 |   | x | https://discord.gg/wHSSTR2d
+Sandro   Wüthrich | 3 | https://github.com/Sandrowue/power_consumption_app_group3  | x | https://discord.gg/wHSSTR2d
 Inka Niemelä | 3 |   |  
 Pyry   Rousku | 4 |   |   | https://discord.gg/wAVSFbnN
 Joonas Pitkänen | 4 |   |  
