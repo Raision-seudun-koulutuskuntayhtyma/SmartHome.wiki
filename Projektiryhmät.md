@@ -6,7 +6,8 @@ Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä | Discord-linkki
 Cecilia   Hansumäe | 1 |   | x | https://discord.gg/FSM5GuAs
 Maria Rantanen | 1 |   |  
 Sonja   Hälikkä | 1 |   |  
-Antti Kaski | 1 |   |  
+Antti Kaski | 1 |   |
+Milla Huotari | | |  
 Karoliina   Bollström | 2 |  | x | https://discord.gg/3qjaxdfE
 Petteri Rauhala | 2 |   |  
 Dildora   Babaerova | 2 |   |  
@@ -18,7 +19,7 @@ Inka Niemelä | 3 |   |  
 Pyry   Rousku | 4 |   |   | https://discord.gg/wAVSFbnN
 Joonas Pitkänen | 4 |   |  
 Hasan   basri Uysal | 4 |   | 
-Niko Koskinen | | |   
+Niko Koskinen | 4 | |   
 Ben   Lindström | 5 |   |  
 Patrick Lindström | 5 |  | x | https://discord.gg/yMpJ7nDbjE
 Jouni   Kiiskilä | 5 |   |  
