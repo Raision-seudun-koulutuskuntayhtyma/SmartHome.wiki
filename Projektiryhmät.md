@@ -1,4 +1,4 @@
-# Projektirymät ja repositoriot
+# Projektiryhmät ja repositoriot
 
 
 Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä | Discord-linkki
