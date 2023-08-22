@@ -27,7 +27,7 @@ Sharmila Yadav | 5 |   |  
 Victoria Lindström | 6 |   |  
 Riku Lehtonen | 6 |   |
 Jari   Laine | 6 |   |  
-Janne Lehtinen | 6 |  | x | https://discord.gg/QFRmkhbVb
+Janne Lehtinen | 6 | https://github.com/LehtJan/SmartHome-Application | x | https://discord.gg/QFRmkhbVb
 Jani   Leveä-Aho | 4 |   | 
 Mika Vainio | Ope |   |  
 
