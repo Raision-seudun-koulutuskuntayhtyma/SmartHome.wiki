@@ -13,7 +13,7 @@ Kun sovellusta rakennetaan, sitä testataan. Nykyisin testauta tehdään jatkuva
 # Käyttöönotto
 Perinteisessä systeemityössä sovellus tai järjestelmä otettiin tuotantoon erillisen ns. **käyttöönottovaiheen** aikana. Nykyisin suositaan jatkuvan käyttöönoton mallia **CI/CD** (Continuous Integration and Continuous Development). Tässä harjoituksessa yhdistetään perinteisen ja ketterän kehittämisen työtapoja.
 
-# Tietotarpeet
+# Tietotarpeet ja tietovarastot
 Tietotarveanalyysin tekemiseksi voi hyödyntää esim. seuraavaa lähtötietotaulukkoa.
 
 | Tietokokonaisuus | Syöttötapa | Lähde |
