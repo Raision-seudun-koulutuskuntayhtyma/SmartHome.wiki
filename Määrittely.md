@@ -8,7 +8,7 @@ Kun määrittely on tehty, voidaan lähteä suunnittelemaan, millä eri tekniiko
 Kun suunnitelmat on tehty, niitä ruvetaan toteuttamaan. Luodaan tietovarastot ja kirjoitetaan tarvittava ohjelmakoodi. 
 
 # Testaus
-Kun sovellusta rakennetaan, niitä testataan. Nykyisin testauta tehdään jatkuvasti eikä vasta toteutuksen jälkeen, kuten perinteisessä mallissa yleensä tehtiin. Testausta kannattaa tehdä esim. **V-mallin** mukaisesti.
+Kun sovellusta rakennetaan, sitä testataan. Nykyisin testauta tehdään jatkuvasti eikä vasta toteutuksen jälkeen, kuten perinteisessä mallissa yleensä tehtiin. Testausta kannattaa tehdä esim. **V-mallin** mukaisesti.
 
 # Käyttöönotto
 Perinteisessä systeemityössä sovellus tai järjestelmä otettiin tuotantoon erillisen ns. **käyttöönottovaiheen** aikana. Nykyisin suositaan jatkuvan käyttöönoton mallia **CI/CD** (Continuous Integration and Continuous Development). Tässä harjoituksessa yhdistetään perinteisen ja ketterän kehittämisen työtapoja.
