@@ -14,7 +14,7 @@ Kun sovellusta rakennetaan, sitä testataan. Nykyisin testauta tehdään jatkuva
 Perinteisessä systeemityössä sovellus tai järjestelmä otettiin tuotantoon erillisen ns. **käyttöönottovaiheen** aikana. Nykyisin suositaan jatkuvan käyttöönoton mallia **CI/CD** (Continuous Integration and Continuous Development). Tässä harjoituksessa yhdistetään perinteisen ja ketterän kehittämisen työtapoja.
 
 # Tietotarpeet
-Tietotarveanalyysin tekemiseksi voi hyödyntää esim. seuraavaa taulukkoa.
+Tietotarveanalyysin tekemiseksi voi hyödyntää esim. seuraavaa lähtötietotaulukkoa.
 
 | Tietokokonaisuus | Syöttötapa | Lähde |
 | --- | --- | --- |
@@ -22,3 +22,12 @@ Pörssisähkön tuntihinta | Automaattinen, HTTP-API | https://porssisahko.net
 Lämpötila-aikasarja | Automaattinen, HTTP-API | https://www.fmi.fi
 Halvan sähkön yläraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan tietokannan historiatietojen perusteella
 Kalliin sähkön alaraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan tietokannan historiatietojen perusteella
+
+Vastaavasti voidaan määritellä tulostiedot:
+
+| Tietokokonaisuus | Esitystapa 
+| --- | --- |
+Sähkön nykyinen tuntihinta | HTML-tekstikenttä
+Sähkön kehitystrendi 4 h | Symboli: nouseva, laskeva, muuttumaton
+Vuorokauden tuntihinnat | HTML-taulukko ja pylväskaavio
+Ennuste 5 vrk | Pylväskaavio 2 pylvästä / vrk.
