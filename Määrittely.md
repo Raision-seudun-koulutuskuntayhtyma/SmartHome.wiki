@@ -33,7 +33,8 @@ Vuorokauden tuntihinnat | HTML-taulukko ja pylväskaavio | Suoraan pörssisähk�
 Ennuste 5 vrk | Pylväskaavio 2 pylvästä / vrk. | Tekoälymallilla tietokannan historiatiedoista
 
 Tietovarastoanalyysin tuloksia voi tallentaa esmin. seuraavasti:
-| Tietokokonaisuus | Tallennuspaippa | Muoto
+| Tietokokonaisuus | Tallennuspaikka | Muoto
 | --- | --- | --- |
 Pörssisähkön tuntihinta | Relaatiotietokanta | Aikasarjataulu
-Lämpötila-aikasarja | Relaatiotietojanta | aikasarjataulu
+Lämpötila-aikasarja | Relaatiotietokanta | aikasarjataulu
+Pörssisähkön keskihinta | Relaatiotietokanta | Näkymä aikasarjasta aikaväleittäin (edell. pvä, viikko, kk ja vuosi)
