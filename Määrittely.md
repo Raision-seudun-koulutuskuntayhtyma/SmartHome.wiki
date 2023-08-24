@@ -25,9 +25,15 @@ Kalliin sähkön alaraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan t
 
 Vastaavasti voidaan määritellä tulostiedot:
 
-| Tietokokonaisuus | Esitystapa 
-| --- | --- |
-Sähkön nykyinen tuntihinta | HTML-tekstikenttä
-Sähkön kehitystrendi 4 h | Symboli: nouseva, laskeva, muuttumaton
-Vuorokauden tuntihinnat | HTML-taulukko ja pylväskaavio
-Ennuste 5 vrk | Pylväskaavio 2 pylvästä / vrk.
+| Tietokokonaisuus | Esitystapa | Muodostaminen
+| --- | --- | --- |
+Sähkön nykyinen tuntihinta | HTML-tekstikenttä | Poiminta pörssisähkön tuntihinnasta
+Sähkön kehitystrendi 4 h | Symboli: nouseva, laskeva, muuttumaton | Lasketaan 4 seuraavan tunnin hinnoista
+Vuorokauden tuntihinnat | HTML-taulukko ja pylväskaavio | Suoraan pörssisähkön tuntihinta-datasta
+Ennuste 5 vrk | Pylväskaavio 2 pylvästä / vrk. | Tekoälymallilla tietokannan historiatiedoista
+
+Tietovarastoanalyysin tuloksia voi tallentaa esmin. seuraavasti:
+| Tietokokonaisuus | Tallennuspaippa | Muoto
+| --- | --- | --- |
+Pörssisähkön tuntihinta | Relaatiotietokanta | Aikasarjataulu
+Lämpötila-aikasarja | Relaatiotietojanta | aikasarjataulu
