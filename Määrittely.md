@@ -10,7 +10,8 @@ Kun suunnitelmat on tehty, niitä ruvetaan toteuttamaan. Luodaan tietovarastot j
 # Testaus
 Kun sovellusta rakennetaan, sitä testataan. Nykyisin testauta tehdään jatkuvasti eikä vasta toteutuksen jälkeen, kuten perinteisessä mallissa yleensä tehtiin. Testausta kannattaa tehdä esim. **V-mallin** mukaisesti.
 
-![V-mallin mukainen testausstrategia](https://github.com/MikaVainio/hirvigui/wiki/09.-Vianhaku-ja-yksikk%C3%B6testaus#v-mallin-sovelluskehitys)
+![testaus-V-malli](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/bfe1bc1f-e0ca-46b1-86a5-360d7cb7d986)
+
 
 # Käyttöönotto
 Perinteisessä systeemityössä sovellus tai järjestelmä otettiin tuotantoon erillisen ns. **käyttöönottovaiheen** aikana. Nykyisin suositaan jatkuvan käyttöönoton mallia **CI/CD** (Continuous Integration and Continuous Development). Tässä harjoituksessa yhdistetään perinteisen ja ketterän kehittämisen työtapoja.
