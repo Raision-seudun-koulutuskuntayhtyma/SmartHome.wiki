@@ -19,3 +19,6 @@ Tietotarveanalyysin tekemiseksi voi hyödyntää esim. seuraavaa taulukkoa.
 | Tietokokonaisuus | Syöttötapa | Lähde |
 | --- | --- | --- |
 Pörssisähkön tuntihinta | Automaattinen, HTTP-API | https://porssisahko.net
+Lämpötila-aikasarja | Automaattinen, HTTP-API | https://www.fmi.fi
+Halvan sähkön yläraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan tietokannan historiatietojen perusteella
+Kalliin sähkön alaraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan tietokannan historiatietojen perusteella
