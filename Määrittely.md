@@ -9,6 +9,7 @@ Kun suunnitelmat on tehty, niitä ruvetaan toteuttamaan. Luodaan tietovarastot j
 
 # Testaus
 Kun sovellusta rakennetaan, sitä testataan. Nykyisin testauta tehdään jatkuvasti eikä vasta toteutuksen jälkeen, kuten perinteisessä mallissa yleensä tehtiin. Testausta kannattaa tehdä esim. **V-mallin** mukaisesti.
+
 ![V-mallin mukainen testausstrategia](https://github.com/MikaVainio/hirvigui/wiki/09.-Vianhaku-ja-yksikk%C3%B6testaus#v-mallin-sovelluskehitys)
 
 # Käyttöönotto
