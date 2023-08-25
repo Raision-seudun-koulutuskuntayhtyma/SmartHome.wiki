@@ -27,32 +27,40 @@ Todellisen web-palvelimen rakentaminen tehdään yleensä käyttämällä jotain
 
 // Ladataan tarvittavat Express kirjastot
 const express = require('express');
-const hbars = require('express-handlebars');
+const hbs = require('hbs');
 
 // EXPRESS-SOVELLUKSEN ASETUKSET
 // -----------------------------
 
-// Luodaan Express-sovellus ja asetetaan kuunneltava TCP-portti
+// Luodaan Express-sovellus ja asetetaan kuunneltava TCP-portti ympäristömuuttujasta tai jos se puuttuu 8080
 const app = express();
 const PORT = process.env.PORT || 8080;
 
-// Määritellään näkymien tuottaminen
-app.engine('handlebars', hbars());
-app.set('view engine','handlebars');
+// Määritellään näkymien tuottaminen, näkymät oletuskansiossa views
+app.set('view engine','hbs');
+
+// TESTIDATA
+// ---------
+
+let data = {
+price: 16.25,
+wind: 3,
+temperature: -17
+}
 
 // REITTIEN MÄÄRITYKSET
+// --------------------
 
-// Määritellään staattisten resurssien polku
+// Määritellään staattisten resurssien polku, josta löytyvät css-ym. asetukset
 app.use(express.static('public'));
 
 
 // Reitti ja tiedot aloitussivulle 
 app.get('/', (req, res) => {
-        res.render('koti',results.rows[0]); // -> koti.handlebars
-    });
-});
+        res.render('home', data); // -> home.handlebars
+    })
 
-// Luodaan kuuntelija portille
+// Luodaan kuuntelija portille ja kaiutetaan tieto konsoliin
 app.listen(PORT);
 console.log(`Palvelin kuuntelee porttia ${PORT}`);
 ```
