@@ -1,5 +1,5 @@
 # Node.js
-Node.js on Googlen **V8 Engine** -moottoriin pohjautuva kokoelma **javascript**-kirjastoja, joiden avulla kirjoitetaan palvelinsovelluksia. Sillä on oma **npm**-pakettienhallinta, jonka avulla asennetaan tarvittavat komponentit sovellukseen. Node.js asennetaan koneeseen tai virtuaalikoneeseen osoitteesta [Nodejs.org:n lataussivulta](https://nodejs.org/en/download). 
+Node.js on Googlen **V8 Engine** -moottoriin pohjautuva kokoelma **javascript**-kirjastoja, joiden avulla kirjoitetaan palvelinsovelluksia. Sillä on oma **npm**-pakettienhallinta, jonka avulla asennetaan tarvittavat komponentit sovellukseen. Node.js asennetaan koneeseen tai virtuaalikoneeseen osoitteesta [Nodejs.org:n lataussivulta](https://nodejs.org/en/download). Node.js:n asennuksen jälkeen asennetaan tarvittavat kirjaston `npm`-komennon avulla.
 
 Yksinkertaisimmillaan palvelimen voi rakentaa muutamalla koodirivillä:
 
@@ -19,13 +19,31 @@ http.createServer(function (req, res) {
 // Asetetaan palvelin kuuntelemaan TCP-porttia 8080
 }).listen(8080);
 ```
-Todellisen web-palvelimen rakentaminen tehdään yleensä käyttämällä jotain sopivaa lisäkirjastoa. **Express** on kenties yleisin kirjasto, jonka varaan sivustoja rakennetaan. Seuraavssa esimerkissä on yksinkertaistettu dynaamisen sivun tuottava palvelin. Seuraavassa esimerkissä on Express-palvelin, joka tuottaa dynaamista sisältöä:
+Todellisen web-palvelimen rakentaminen tehdään yleensä käyttämällä jotain sopivaa lisäkirjastoa. **Express** on kenties yleisin kirjasto, jonka varaan sivustoja rakennetaan. Seuraavssa esimerkissä on yksinkertaistettu dynaamisen sivun tuottava palvelin. Siinä on Express-palvelin, joka tuottaa dynaamista sisältöä. Sivuston dynaaminen sisältö luodaan käyttämällä **Handlebars**-kirjaston mallineita (template). Sivut luodaan mallineen avulla siten, että dynaaminen sisältö sijoitetaan kaksoisaaltosulkeiden `{{}}` sisälle. Muutoin tiedostoon voidaan sijoittaa tavallisia html-elementtejä. Tidoston tyypiksi annetaan `.hbs`.
+
+Malline näyttää seuraavalta:
+```html
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynaaminen esimerkki</title>
+</head>
+<body>
+    <h1>Sähkö maksaa nyt {{price}} snt/kWh</h1>
+    <h2>Tuulen nopeus on {{wind}} m/s</h2>
+    <h2>Lämpötila on {{temperature}}</h2>
+</body>
+</html>
+```
+Mallineen dynaaminen sisältö `price`, `wind` ja `temperature` muodostetaan palvelimen url-reitityksessä. Palvelinsovellus on rakennettu seuraavasti:
 
 ```javascript
 // KIRJASTOJEN LATAUKSET
 // --------------------- 
 
-// Ladataan tarvittavat Express kirjastot
+// Ladataan tarvittavat Express ja Handlebars kirjastot
 const express = require('express');
 const hbs = require('hbs');
 
@@ -57,10 +75,18 @@ app.use(express.static('public'));
 
 // Reitti ja tiedot aloitussivulle 
 app.get('/', (req, res) => {
-        res.render('home', data); // -> home.handlebars
+        res.render('home', data); // -> home.hbs
     })
 
 // Luodaan kuuntelija portille ja kaiutetaan tieto konsoliin
 app.listen(PORT);
 console.log(`Palvelin kuuntelee porttia ${PORT}`);
 ```
+Jotta sovellus toimisi, on asennettava tarvittavat kirjastot ennen sovelluksen käynnistämistä:
+
+* Express `npm i express`
+* Handlebars `npm i hbs`
+
+Sovelluksen voi käynnistää komennolla `node sovelluksenNimi.js`. Sovelluskehityksen aikana sovellukseen tehdään useita muutoksia lyhyen ajan sisällä, jolloin sivujen päivittämien saattaa olla hankalaa pysäyttämällä (`ctrl` + `c`) ja käynnistämällä palvelin jokaisen muutoksen jälkeen. Ratkaisuna voi käyttää erillistä `nodemon`-komentoa. Sen voi asentaa globaalisti komennolla `npm install -g nodemon`. Sovellus käynnistetään komennolla `nodemon sovelluksenNimi.js`. Jos koodia muuetaan ja tiedosto tallennetaan, palvelin päivittyy automaattisesti.
+
+> :bulb: Jos `node`- tai `nodemon`-komento ei toimi VS Coden terminaalista käsin, voi käyttää Noden mukana tullutta komentorivi-ikkunaa. Se löytyy käynnistysvalikosta Node.js-kansiosta nimellä `node.js command prompt`.
