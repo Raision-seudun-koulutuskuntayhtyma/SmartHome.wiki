@@ -23,14 +23,18 @@ Tyypillinen sovellus luodaan **MVC**-mallin (Model-View-Controller) mukaisesti. 
 Yksinkertaisimmillaan palvelimen voi rakentaa muutamalla koodirivillä:
 
 ```javascript
-// Otetaan käyttöön web-palvelinkirjasto
+// Otetaan käyttöön web-palvelinkirjasto http
 const http = require('http');
 
 // Määritellään palvelin joka käyttää argumentteina pyyntöä ja vastausta
-http.createServer(function (req, res) {
+http.createServer((req, res) =>{
 
+  // Luetaan pyynnön tyyppi ja url ja näytetään ne konsolissa
+  let method = req.method
+  let url = req.url
+  console.log('Pyytö oli ', method, 'ja url ',  url)
   // Muodostetaan HTTP-otsake
-  res.writeHead(200, {'Content-Type': 'text/html'});
+  res.writeHead(200, {'Content-Type': 'text/plain'});
 
   // Lähetetään sivun sisältö ja suljetaan yhteys
   res.end('Tervetuloa NODE-palvelimeen!');
@@ -38,7 +42,7 @@ http.createServer(function (req, res) {
 // Asetetaan palvelin kuuntelemaan TCP-porttia 8080
 }).listen(8080);
 ```
-Todellisen web-palvelimen rakentaminen tehdään yleensä käyttämällä jotain sopivaa lisäkirjastoa. **Express** on kenties yleisin kirjasto, jonka varaan sivustoja rakennetaan. Seuraavssa esimerkissä on yksinkertaistettu dynaamisen sivun tuottava palvelin. Siinä on Express-palvelin, joka tuottaa dynaamista sisältöä. Sivuston dynaaminen sisältö luodaan käyttämällä **Handlebars**-kirjaston mallineita (template). Sivut luodaan mallineen avulla siten, että dynaaminen sisältö sijoitetaan kaksoisaaltosulkeiden `{{}}` sisälle. Muutoin tiedostoon voidaan sijoittaa tavallisia html-elementtejä. Tidoston tyypiksi annetaan `.hbs`.
+Palvelin tutkii, minkä pyynnön selain lähettää ja vastaa pyyntöön (oli se mikä tahansa) lähettämällä vastauksen muotoilemattomana tekstinä. Vastauksen mukana tulee otsake (header), jossa tilatietona virhekoodi 200 (OK) ja ilmoitus sisällön tietotyypistä (plain text). Yhteys katkaistaan `end()`-metodin avulla ja samalla lähetetään varsinainen vastaus. Sovellukseen voitaisiin rakentaa reititys eri url-osoitteisiin if- tai case-rakenteen avulla. Node.js:n peruskirjastot mahdollistaisivat myös tiedostojen, esim. html-dokumenttien lukemisen ja niiden lähettämisen vastauksena pyyntöön. Käytännössä tämä saattaisi muodostua työlääksi. Siksi todellisen web-palvelimen rakentaminen tehdään yleensä käyttämällä jotain sopivaa lisäkirjastoa. **Express** on kenties yleisin kirjasto, jonka varaan sivustoja rakennetaan. Seuraavassa esimerkissä on yksinkertaistettu dynaamisen sivun tuottava palvelin. Siinä on Express-palvelin, joka tuottaa dynaamista sisältöä. Sivuston dynaaminen sisältö luodaan käyttämällä **express-handlebars**-kirjaston mallineita (template). Sivut luodaan mallineen avulla siten, että dynaaminen sisältö sijoitetaan kaksoisaaltosulkeiden `{{}}` sisälle. Muutoin tiedostoon voidaan sijoittaa tavallisia html-elementtejä. Tidoston tyypiksi annetaan `.handlebars`.
 
 Malline näyttää seuraavalta:
 ```html
