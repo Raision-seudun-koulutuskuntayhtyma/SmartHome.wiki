@@ -127,7 +127,7 @@ app.listen(PORT);
 console.log(`Palvelin kuuntelee porttia ${PORT}`);
 ```
 
-Sivun sisältö luodaan komennolla `res.render(näkymänNimi, dynaaminenData). Erillistä otsaketta ei muodosteta, vaan kirjasto huolehtii sen muodostamisesta. Lisäksi kirjasto huolehtii tarvittavien otsakkeiden muodostamisesta ja tilatiedon välittämisestä. Kotisivun lataus Postman-sovelluksesta katsottuna näyttää seuraavalta:
+Sivun sisältö luodaan komennolla `res.render(näkymänNimi, dynaaminenData)`. Erillistä otsaketta ei muodosteta, vaan kirjasto huolehtii sen muodostamisesta. Lisäksi kirjasto huolehtii tilatiedon välittämisestä ja virhetilanteissa se kertoo melko perusteellisesti, mikä virhe sivun muodostamisessa on tapahtunut. Kotisivun lataus Postman-sovelluksesta katsottuna näyttää seuraavalta:
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/9ceb5d15-7f7a-46cd-88f5-abbedd84f95d)
 
