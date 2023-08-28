@@ -46,64 +46,83 @@ Palvelin tutkii, minkä pyynnön selain lähettää ja vastaa pyyntöön (oli se
 
 Palvelinsovelluksen rakentaminen vaatii tietyn hakemistorakenteen. Projektin juurihakemistoon luodaan varsinainen palvelinsovellus, jolle annetaan yleensä nimeksi `app.js`. Sivuilla käytettyjä elementtejä varten määritellään staattisten resurssien kansio, jolle annetaan yleensä nimeksi `public` sen alle luodaan yleensä tarvittavat hakemistot tyylitiedostoille, kuville, kuvakkeille ja selaimen JavaScript-tiedostoille. Yleensä niille annetaan nimiksi `css`, `images`, `icons` ja `JavaScript`. 
 
-Malline näyttää seuraavalta:
+![Hakemistorakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/a4d9159a-9591-45c3-b172-830a1ae8670c)
+
+
+Layout-malline on määrittely siitä, mitä resursseja, esim. css-tyyljeä useamman sivun sisältö käyttää. Se näyttää seuraavalta:
+
 ```html
 <!DOCTYPE html>
 <html lang="fi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dynaaminen esimerkki</title>
+    <title>Sähkövahti</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Sähkö maksaa nyt {{price}} snt/kWh</h1>
-    <h2>Tuulen nopeus on {{wind}} m/s</h2>
-    <h2>Lämpötila on {{temperature}}</h2>
+
+    {{{body}}}
+
 </body>
 </html>
 ```
-Mallineen dynaaminen sisältö `price`, `wind` ja `temperature` muodostetaan palvelimen url-reitityksessä. Palvelinsovellus on rakennettu seuraavasti:
+
+Koodissa `{{{body}}}` korvautuu kunkin erillisen sivun sisällöllä. Esimerkissä `index.handlebars`-tiedoston sisältö tulee ```{{{body}}}```:n tilalle kun sivu ladataan selaimelle. Huomaa viittaus tyylisivuihin: niissä ei ole `public`-hakemistotasoa. Kotisivun `index.handlebars` sisältö on seuraava:
+
+```html
+<h1>Sähkö on nyt kallista</h1>
+<h1 class="expensive">{{price}} snt/kWh</h1>
+<h2>Tuuli {{wind}} m/s</h2>
+<h2>Lämpötila {{temperature}} &deg; C</h2>
+```
+Mallineen dynaaminen sisältö `price`, `wind` ja `temperature` muodostetaan palvelimen `app.js` url-reitityksessä. 
+
+Palvelinsovellus on rakennettu seuraavasti:
 
 ```javascript
-// KIRJASTOJEN LATAUKSET
-// --------------------- 
+// WEB-PALVELIN SÄHKÖN HINNAN SEURANTAAN JA ENNUSTAMISEEN
+// ======================================================
 
-// Ladataan tarvittavat Express ja Handlebars kirjastot
+// KIRJASTOJEN LATAUKSET
+// ---------------------
+
+// Ladataan tarvittavat Express kirjastot
 const express = require('express');
-const hbs = require('hbs');
+const {engine} = require('express-handlebars');
 
 // EXPRESS-SOVELLUKSEN ASETUKSET
 // -----------------------------
 
-// Luodaan Express-sovellus ja asetetaan kuunneltava TCP-portti ympäristömuuttujasta tai jos se puuttuu 8080
+// Luodaan Express-sovellus ja määritellään kuunneltava TCP-portti ympäristömuuttujasta tai 8080
 const app = express();
 const PORT = process.env.PORT || 8080;
 
-// Määritellään näkymien tuottaminen, näkymät oletuskansiossa views
-app.set('view engine','hbs');
+// Määritellään resurssien, kuten css-tiedostojen kansioksi public
+app.use(express.static('public'))
 
-// TESTIDATA
-// ---------
+// Määritellään mallineiden käyttöasetukset
+app.engine('handlebars', engine());
+app.set('view engine', 'handlebars');
 
-let data = {
-price: 16.25,
-wind: 3,
-temperature: -17
-}
+// Määritellään hakemisto, josta näkymät (sivut) löytyvät
+app.set('views', './views');
 
 // REITTIEN MÄÄRITYKSET
 // --------------------
 
-// Määritellään staattisten resurssien polku, josta löytyvät css-ym. asetukset
-app.use(express.static('public'));
-
-
-// Reitti ja tiedot aloitussivulle 
+// Kotisivun reitti ja dynaaminen data
 app.get('/', (req, res) => {
-        res.render('home', data); // -> home.hbs
-    })
 
-// Luodaan kuuntelija portille ja kaiutetaan tieto konsoliin
+    // Testidataa dynaamisen sivun testaamiseksi
+    let data = {
+        'price': 32.25,
+        'wind': 4,
+        'temperature': 21
+    }
+    res.render('index', data);
+});
+
+// PALVELIMEN KÄYNNISTYS
 app.listen(PORT);
 console.log(`Palvelin kuuntelee porttia ${PORT}`);
 ```
