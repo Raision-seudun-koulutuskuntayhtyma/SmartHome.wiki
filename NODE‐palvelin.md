@@ -3,6 +3,8 @@ Node.js on Googlen **V8 Engine** -moottoriin pohjautuva kokoelma **javascript**-
 
 ![NodeJaSelain](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/dbdedd35-f1ba-4503-8fe0-c36966da7b3f)
 
+Web-pohjaisessa sovelluksessa selain lähettää **http**- tai **https**-protokollan avulla pyyntöjä palvelinsovellukselle, joka vastaa niihin lähettämällä www-sivun tai dataa. Näiden lisäksi lähetetään statustieto kertomaan pyynnön onnistumisesta tai mahdollisesta virhetilanteesta. Vastauksen otsaketiedoissa kerrotaan myös vastauksen tietotyyppi.
+
 Yksinkertaisimmillaan palvelimen voi rakentaa muutamalla koodirivillä:
 
 ```javascript
