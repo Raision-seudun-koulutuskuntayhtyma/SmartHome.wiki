@@ -128,8 +128,8 @@ console.log(`Palvelin kuuntelee porttia ${PORT}`);
 ```
 Jotta sovellus toimisi, on asennettava tarvittavat kirjastot ennen sovelluksen käynnistämistä:
 
-* Express `npm i express`
-* Handlebars `npm i express-handlebars`
+* Express `npm install express`
+* Handlebars `npm install express-handlebars`
 
 Sovelluksen voi käynnistää komennolla `node sovelluksenNimi.js`. Sovelluskehityksen aikana sovellukseen tehdään useita muutoksia lyhyen ajan sisällä, jolloin sivujen päivittämien saattaa olla hankalaa pysäyttämällä (`ctrl` + `c`) ja käynnistämällä palvelin jokaisen muutoksen jälkeen. Ratkaisuna voi käyttää erillistä `nodemon`-komentoa. Sen voi asentaa globaalisti komennolla `npm install -g nodemon`. Sovellus käynnistetään komennolla `nodemon sovelluksenNimi.js`. Jos koodia muuetaan ja tiedosto tallennetaan, palvelin päivittyy automaattisesti.
 
