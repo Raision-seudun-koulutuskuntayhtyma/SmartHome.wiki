@@ -12,10 +12,13 @@ Sovellusta varten kannattaa luoda repositorio Githubiin ja kloonata se paikallis
 Ajoympäristö asennetaan osoitteesta https://nodejs.org/en löytyvän latauspainikkeen avulla. Yleensä kannattaa käyttää viimeisintä **LTS**-versiota. Asennusohjelma pyytää sulkemaan muut sovellukset ja varsinainen asennus käynnistetään komponenttien valinnan jälkeen asennusohjelman avaamasta komentoikkunasta. Asennus luo Node.js-ohjelmaryhmän käynnistysvalikkoon. Sieltä löytyy varsinaisen ajoympäristön lisäksi hallintaan tarkoitettu komentokehote sekä dokumentaatio. 
 
 ### Nodemon
-Nodemon on järkevää asentaa kaikissa projekteissa käytettäväksi tekemällä ns. globaali asennus. Se tehdään komennolla `npm install nodemon -g`.
+Nodemon on järkevää asentaa kaikissa projekteissa käytettäväksi tekemällä ns. globaali asennus. Se tehdään komennolla `npm install nodemon -g`. Sovellus käynnisteään tämän jälkeen komennolle `nodemon app`, mikäli sovelluksen pääohjelman nimi on `app.js`, kuten se yleisesti nimetään.
 
 ### Projektiasetusten luominen
-Node-projektin tarvitsemat kirjastot ja keskeiset tiedot itse sovelluksesta tallentuvat `package.json`-tiedostoon. Tarkemmat tiedot kirjastoista tallentuvat `package-lock-json` tiedostoon. Nämä tiedostot luodaan komennolla `npm init`
+Node-projektin tarvitsemat kirjastot ja keskeiset tiedot itse sovelluksesta tallentuvat `package.json`-tiedostoon. Tarkemmat tiedot kirjastoista tallentuvat `package-lock-json` tiedostoon. Nämä tiedostot luodaan komennolla `npm init`. Komento kysyy käyttäjältä perustiedot sovelluksesta. Kysymykset voi tarvittaessa ohittaa painamalla `enter`-näppäintä. Myöhemmin, kun sovellukseen lisätään kirjastokomponentteja, niiden tiedot lisätään tidostoon `npm install` komentoa käytettäessä.
+
+### Sovelluksen ohjelmointi
+Tyypillinen sovellus luodaan **MVC**-mallin (Model-View-Controller) mukaisesti. Siinä sovellus jaetaan kolmeen päätoimintoon. **Model** huolehtii datan käsittelystä, esim. tietojen lukemisesta ja tallentamisesta tietokantaan. **View** huolehtii sivujen sisällön muodostamisesta. **Controller** puolestaan huolehtii palvelimen yleisestä toiminnasta ja tiedonsiirrosta tietovaraston (Model) ja sivujen (View) välillä. Yksinkertaisissa sovelluksissa javascript-koodi voidaan kirjoittaa yhteen ainoaan tiedostoon. Monimutkaisemmissa sovelluksissa koodi hajautetaan useampaan moduuliin. Sovellusten rakentamisen helpottamiseksi käytetään usein jotakin valmista kirjastoa, jotka edellyttävät tiettyä hakemisto ja tiedostorakennetta. Ne selviävät kirjaston dokumentaatiosta, joka on saatavissa **npm-sivustosta** tai kirjaston github-repositoriosta.
 
 Yksinkertaisimmillaan palvelimen voi rakentaa muutamalla koodirivillä:
 
