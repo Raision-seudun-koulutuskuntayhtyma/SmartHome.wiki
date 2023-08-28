@@ -189,7 +189,6 @@ Selaimelle lähetetään `hourly.handlebars`-näkymän kautta tunti ja sen aikai
 ```
 Taulukkoon tallennetut tiedot ilman erillisiä css-määrityksiä näyttävät seuraavalta:
 
-![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/a056d81f-24db-40ae-ba26-bdbdf89656bd)
-
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/8bca2534-705f-4940-8a5b-c2d6819d3141)
 
 
