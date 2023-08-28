@@ -133,6 +133,18 @@ Jotta sovellus toimisi, on asennettava tarvittavat kirjastot ennen sovelluksen k
 
 Sovelluksen voi käynnistää komennolla `node sovelluksenNimi.js`. Sovelluskehityksen aikana sovellukseen tehdään useita muutoksia lyhyen ajan sisällä, jolloin sivujen päivittämien saattaa olla hankalaa pysäyttämällä (`ctrl` + `c`) ja käynnistämällä palvelin jokaisen muutoksen jälkeen. Ratkaisuna voi käyttää erillistä `nodemon`-komentoa. Sen voi asentaa globaalisti komennolla `npm install -g nodemon`. Sovellus käynnistetään komennolla `nodemon sovelluksenNimi.js`. Jos koodia muuetaan ja tiedosto tallennetaan, palvelin päivittyy automaattisesti.
 
+Sovelluksen tyylimääritykset on tallennettu tiedostoon `styles.css`, joka on sijoitettu `public/css/`-hakemistoon. Tyylimääritykset ovat seuraavat:
+
+```css
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.expensive {
+    font-size: xx-large;
+    color: darkred;
+}
+```
+
 > :bulb: Jos `node`- tai `nodemon`-komento ei toimi VS Coden terminaalista käsin, voi käyttää Noden mukana tullutta komentorivi-ikkunaa. Se löytyy käynnistysvalikosta Node.js-kansiosta nimellä `node.js command prompt`.
 
 > :warning: Express ja sen erilaiset template-kirjastot ovat jatkuvan kehitystyön alla. Vanhat ohjeet ja tutoriaalit eivät välttämättä toimi enää muutaman vuoden kuluttua. Tarkista kirjaston oikea käyttöönotto aina npm:n sivuilta tai tekijöiden github-repositoriosta. Toki vanhakin esimerkki saattaa toimia käyttämällä kirjaston vanhempaa versiota. Vanhoissa versioissa on kuitenkin aina haavoittuvuuksien vaara, mutta npm-asennusohjelma onneksi varoittaa niistä.
