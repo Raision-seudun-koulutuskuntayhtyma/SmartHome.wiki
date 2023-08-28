@@ -151,7 +151,7 @@ body {
 
 Sovelluksen kotisivu näyttää selaimesta katsottuna seuraavalta:
 
-![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/c3bfd0ce-3891-41d7-b93f-82d9465eb592)
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/a8d4ed21-66ba-4479-aa60-9af5c7599118)
 
 
 ## Handlebars-tiedosto
