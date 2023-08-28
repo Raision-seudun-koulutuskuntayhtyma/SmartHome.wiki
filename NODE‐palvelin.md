@@ -149,6 +149,11 @@ body {
 
 > :warning: Express ja sen erilaiset template-kirjastot ovat jatkuvan kehitystyön alla. Vanhat ohjeet ja tutoriaalit eivät välttämättä toimi enää muutaman vuoden kuluttua. Tarkista kirjaston oikea käyttöönotto aina npm:n sivuilta tai tekijöiden github-repositoriosta. Toki vanhakin esimerkki saattaa toimia käyttämällä kirjaston vanhempaa versiota. Vanhoissa versioissa on kuitenkin aina haavoittuvuuksien vaara, mutta npm-asennusohjelma onneksi varoittaa niistä.
 
+Sovelluksen kotisivu näyttää selaimesta katsottuna seuraavalta:
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/c3bfd0ce-3891-41d7-b93f-82d9465eb592)
+
+
 ## Handlebars-tiedosto
 Express-Handlebars-kirjastoa käytettäessä on hyvä pitää mielessä, että kyseessä on oma ohjelmointikieli, jolla sivut kirjoitetaan. Se ei ole puhdasta html-kieltä, vaans siinä on omat komentonsa ja rakenteensa, joita käytetään dynaamisten sivujen muodostamiseen. Tietokantoja käytettäessä dynaamisen sisällön näyttäminen saattaa jopa muuttua helpommaksi, kuin sovellukseen kirjoitettua testidataa käytettäessä. Seuraavassa esimerkissä on luotu toinen reitti, josta saadaan tuntihinnat seuraavalle kolmelle tunnille. Pääohjelmaan `app.js` kirjoitettu reitti ja testidata näyttävät seuraavilta:
 
@@ -182,5 +187,9 @@ Selaimelle lähetetään `hourly.handlebars`-näkymän kautta tunti ja sen aikai
     {{/each}}
 </Table>
 ```
+Taulukkoon tallennetut tiedot ilman erillisiä css-määrityksiä näyttävät seuraavalta:
+
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/a056d81f-24db-40ae-ba26-bdbdf89656bd)
+
 
 
