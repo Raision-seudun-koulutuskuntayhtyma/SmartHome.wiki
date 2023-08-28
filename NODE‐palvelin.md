@@ -1,5 +1,5 @@
 # Node.js
-Node.js on Googlen **V8 Engine** -moottoriin pohjautuva kokoelma **javascript**-kirjastoja, joiden avulla kirjoitetaan palvelinsovelluksia. Sillä on oma **npm**-pakettienhallinta, jonka avulla asennetaan tarvittavat komponentit sovellukseen. Node.js asennetaan koneeseen tai virtuaalikoneeseen osoitteesta [Nodejs.org:n lataussivulta](https://nodejs.org/en/download). Node.js:n asennuksen jälkeen asennetaan tarvittavat kirjastot `npm`-komennon avulla.
+Node.js on Googlen **V8 Engine** -moottoriin pohjautuva **javascript**-ajoympäristö ja kokoelma javascript-kirjastoja, joiden avulla kirjoitetaan palvelinsovelluksia. Normaalisti javascript-koodia ajetaan selaimessa, jolloin erillistä tulkkia ei tarivita. Palvelinsovelluksessa ei taas ole järkevää käyttää selaimen ympäristöä. Sillä on oma **npm**-pakettienhallinta, jonka avulla asennetaan tarvittavat komponentit sovellukseen. Node.js asennetaan koneeseen tai virtuaalikoneeseen osoitteesta [Nodejs.org:n lataussivulta](https://nodejs.org/en/download). Node.js:n asennuksen jälkeen asennetaan tarvittavat kirjastot `npm`-komennon avulla.
 
 ![NodeJaSelain](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/dbdedd35-f1ba-4503-8fe0-c36966da7b3f)
 
