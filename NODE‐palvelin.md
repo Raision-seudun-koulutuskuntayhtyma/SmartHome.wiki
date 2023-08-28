@@ -148,3 +148,39 @@ body {
 > :bulb: Jos `node`- tai `nodemon`-komento ei toimi VS Coden terminaalista käsin, voi käyttää Noden mukana tullutta komentorivi-ikkunaa. Se löytyy käynnistysvalikosta Node.js-kansiosta nimellä `node.js command prompt`.
 
 > :warning: Express ja sen erilaiset template-kirjastot ovat jatkuvan kehitystyön alla. Vanhat ohjeet ja tutoriaalit eivät välttämättä toimi enää muutaman vuoden kuluttua. Tarkista kirjaston oikea käyttöönotto aina npm:n sivuilta tai tekijöiden github-repositoriosta. Toki vanhakin esimerkki saattaa toimia käyttämällä kirjaston vanhempaa versiota. Vanhoissa versioissa on kuitenkin aina haavoittuvuuksien vaara, mutta npm-asennusohjelma onneksi varoittaa niistä.
+
+## Handlebars-tiedosto
+Express-Handlebars-kirjastoa käytettäessä on hyvä pitää mielessä, että kyseessä on oma ohjelmointikieli, jolla sivut kirjoitetaan. Se ei ole puhdasta html-kieltä, vaans siinä on omat komentonsa ja rakenteensa, joita käytetään dynaamisten sivujen muodostamiseen. Tietokantoja käytettäessä dynaamisen sisällön näyttäminen saattaa jopa muuttua helpommaksi, kuin sovellukseen kirjoitettua testidataa käytettäessä. Seuraavassa esimerkissä on luotu toinen reitti, josta saadaan tuntihinnat seuraavalle kolmelle tunnille. Pääohjelmaan `app.js` kirjoitettu reitti ja testidata näyttävät seuraavilta:
+
+```javascript
+// Tuntihintasivun reitti ja dynaaminen data
+app.get('/hourly', (req, res) => {
+
+    // Testidataa dynaamisen sivun testaamiseksi
+    let tableData = {hourlyPrices:[
+        {hour: 8, price: 31.22},
+        {hour: 9, price: 32.55},
+        {hour: 10, price: 31.44}
+    ]}
+
+    res.render('hourly', tableData);
+});
+```
+Selaimelle lähetetään `hourly.handlebars`-näkymän kautta tunti ja sen aikainen sähkön hinta. Jotta sitä voitaisiin käyttää näkymässä tarvitaan taulukkomuotoiselle datalle oma avain `hourlyPrices`, jonka arvona on lista avain-arvopareja. Tämä siksi, ettei handlebars osaa käsitellä kunnolla indeksejä, vaan se tarvitsee kaksoisaaltosulkeiden sisälle jonkin avaimen. Handlebars osaa kuitenkin iteroida avain-arvopari listaa. Handlebars-tiedosto näyttää seuraavalta:
+
+```handlebars
+<h1>Sähkön tuntihinnat</h1>
+<Table>
+    <tr>
+        <th>Kello</th>
+        <th>Hinta snt/kWh</th>
+    </tr>
+    {{#each hourlyPrices}}
+    <tr>
+        <td>{{hour}}</td>
+        <td>{{price}}</td>
+    {{/each}}
+</Table>
+```
+
+
