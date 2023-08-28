@@ -1,9 +1,21 @@
 # Node.js
-Node.js on Googlen **V8 Engine** -moottoriin pohjautuva **javascript**-ajoympäristö ja kokoelma javascript-kirjastoja, joiden avulla kirjoitetaan palvelinsovelluksia. Normaalisti javascript-koodia ajetaan selaimessa, jolloin erillistä tulkkia ei tarivita. Palvelinsovelluksessa ei taas ole järkevää käyttää selaimen ympäristöä. Sillä on oma **npm**-pakettienhallinta, jonka avulla asennetaan tarvittavat komponentit sovellukseen. Node.js asennetaan koneeseen tai virtuaalikoneeseen osoitteesta [Nodejs.org:n lataussivulta](https://nodejs.org/en/download). Node.js:n asennuksen jälkeen asennetaan tarvittavat kirjastot `npm`-komennon avulla.
+Node.js on Googlen **V8 Engine** -moottoriin pohjautuva **javascript**-ajoympäristö ja kokoelma javascript-kirjastoja, joiden avulla kirjoitetaan palvelinsovelluksia. Normaalisti javascript-koodia ajetaan selaimessa, jolloin erillistä tulkkia ei tarivita. Palvelinsovelluksessa ei taas ole järkevää käyttää selaimen ympäristöä. Node.js-ajoympäristöllä on oma **npm**-pakettienhallinta, jonka avulla asennetaan tarvittavat komponentit sovellukseen. Node.js asennetaan koneeseen tai virtuaalikoneeseen osoitteesta [Nodejs.org:n lataussivulta](https://nodejs.org/en/download). Node.js:n asennuksen jälkeen asennetaan tarvittavat kirjastot `npm`-komennon avulla.
 
 ![NodeJaSelain](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/dbdedd35-f1ba-4503-8fe0-c36966da7b3f)
 
 Web-pohjaisessa sovelluksessa selain lähettää **http**- tai **https**-protokollan avulla pyyntöjä palvelinsovellukselle, joka vastaa niihin lähettämällä www-sivun tai dataa. Näiden lisäksi lähetetään statustieto kertomaan pyynnön onnistumisesta tai mahdollisesta virhetilanteesta. Vastauksen otsaketiedoissa kerrotaan myös vastauksen tietotyyppi.
+
+## Sovelluksen rakentaminen
+Sovellusta varten kannattaa luoda repositorio Githubiin ja kloonata se paikalliselle koneelle. Repositorioon lisätään `.gitignore`-tiedosto estämään Node.js-kirjastojen tallentuminen etärepositorioon. Tiedoston malliksi (template) valitaan Node.  Ajoympäristön asentamisen jälkeen kannattaa tehdä **Nodemon**-laajennuksen asentaminen. Sen avulla palvelinta ei tarvitse käynnistää uudelleen koodimuutosten jälkeen, vaan palvelin käynnistyy automaattisesti uudelleen, kun kooditiedosto tallennetaan. Yleensä palvelinsovellukset luodaan käyttämällä jotakin kirjastoa, joka yksinkertaistaa ja automatisoi palvelinsovelluksen kirjoittamista. Tarvittavat kirjastot rekisteröidään repositorioon luotavan `package.json`-tiedoston avulla.
+
+### Node.js-asennus
+Ajoympäristö asennetaan osoitteesta https://nodejs.org/en löytyvän latauspainikkeen avulla. Yleensä kannattaa käyttää viimeisintä **LTS**-versiota. Asennusohjelma pyytää sulkemaan muut sovellukset ja varsinainen asennus käynnitetään komponenttien valinnan jälkeen asennusohjelman avaamasta komentoikkunasta. Asennus luo Node.js-ohjelmaryhmän käynnistysvalikkoon. Sieltä löytyy varsinaisen ajoympäristön lisäksi hallintaan tarkoitettu komentokehote sekä dokumentaatio. 
+
+### Nodemon
+Nodemon on järkevää asentaa kaikissa projekteissa käytettäväksi tekemällä ns. globaali asennus. Se tehdään komennolla `npm install nodemon -g`.
+
+### Projektiasetusten luominen
+Node-projektin tarvitsemat kirjastot ja keskeiset tiedot itse sovelluksesta tallentuvat `package.json`-tiedostoon. Tarkemmat tiedot kirjastoista tallentuvat `package-lock-json` tiedostoon. Nämä tiedostot luodaan komennolla `npm init`
 
 Yksinkertaisimmillaan palvelimen voi rakentaa muutamalla koodirivillä:
 
