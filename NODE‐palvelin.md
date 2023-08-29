@@ -160,7 +160,7 @@ Sovelluksen kotisivu näyttää selaimesta katsottuna seuraavalta:
 
 
 ## Handlebars-tiedosto
-Express-Handlebars-kirjastoa käytettäessä on hyvä pitää mielessä, että kyseessä on oma ohjelmointikieli, jolla sivut kirjoitetaan. Se ei ole puhdasta html-kieltä, vaans siinä on omat komentonsa ja rakenteensa, joita käytetään dynaamisten sivujen muodostamiseen. Tietokantoja käytettäessä dynaamisen sisällön näyttäminen saattaa jopa muuttua helpommaksi, kuin sovellukseen kirjoitettua testidataa käytettäessä. Seuraavassa esimerkissä on luotu toinen reitti, josta saadaan tuntihinnat seuraavalle kolmelle tunnille. Pääohjelmaan `app.js` kirjoitettu reitti ja testidata näyttävät seuraavilta:
+Express-Handlebars-kirjastoa käytettäessä on hyvä pitää mielessä, että kyseessä on oma ohjelmointikieli, jolla sivut kirjoitetaan. Se ei ole puhdasta html-kieltä, vaan siinä on omat komentonsa ja rakenteensa, joita käytetään dynaamisten sivujen muodostamiseen. Tietokantoja käytettäessä dynaamisen sisällön näyttäminen saattaa jopa muuttua helpommaksi, kuin sovellukseen kirjoitettua testidataa käytettäessä. Seuraavassa esimerkissä on luotu toinen reitti, josta saadaan tuntihinnat seuraavalle kolmelle tunnille. Pääohjelmaan `app.js` kirjoitettu reitti ja testidata näyttävät seuraavilta:
 
 ```javascript
 // Tuntihintasivun reitti ja dynaaminen data
