@@ -189,6 +189,7 @@ Selaimelle lähetetään `hourly.handlebars`-näkymän kautta tunti ja sen aikai
     <tr>
         <td>{{hour}}</td>
         <td>{{price}}</td>
+    </tr>
     {{/each}}
 </Table>
 ```
