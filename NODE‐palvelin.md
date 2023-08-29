@@ -49,7 +49,7 @@ Palvelinsovelluksen rakentaminen vaatii tietyn hakemistorakenteen. Projektin juu
 ![Hakemistorakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/a4d9159a-9591-45c3-b172-830a1ae8670c)
 
 
-Layout-malline `main.handlebar` on määrittely siitä, mitä resursseja, esim. css-tyyljeä useamman sivun sisältö käyttää. Se näyttää seuraavalta:
+Layout-malline `main.handlebars` on määrittely siitä, mitä resursseja, esim. css-tyyljeä useamman sivun sisältö käyttää. Se näyttää seuraavalta:
 
 ```html
 <!DOCTYPE html>
