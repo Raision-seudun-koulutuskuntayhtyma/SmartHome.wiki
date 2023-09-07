@@ -27,6 +27,8 @@ Lämpötila-aikasarja | Automaattinen, HTTP-API | https://www.fmi.fi
 Halvan sähkön yläraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan tietokannan historiatietojen perusteella
 Kalliin sähkön alaraja | Manuaalinen, web-lomake | manuaalinen tai lasketaan tietokannan historiatietojen perusteella
 
+> :bulb: porssisahko.net -palvelun api palauttaa aikatiedot ISO-standardin mukaisessa muodossa `VVVV-KK-PPTHH:MM:SS.tttZ` Z kertoo, että aikavyöhyke on 0-meridiaanin aika (Lontoong Greenwich). Nykyisin vyöhykkeestä käytetään nimitystä UTC (Universal Time Coordinated). Aiemmin käytettiin termiä GMT (Greenwich Mean Time). Suomen aika on talvella 2 tuntia edellä ja kesäaikaa käytettäessä 3 tuntia edellä. Suomen aikavyöhykkeesstä käytetään lyhennettä EET (East European Standard Time). Käyttöjärjestelmissä viitataan usein pääkaupunkeihin tyyliin Helsinki, Vilna, Tallinna, Kiova jne.
+
 Vastaavasti voidaan määritellä tulostiedot:
 
 | Tietokokonaisuus | Esitystapa | Muodostaminen
