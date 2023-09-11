@@ -253,9 +253,19 @@ Node.js-sovelluksessa `package.json`-tiedostoon lisätään
 }
 ```
 
+## DocString
+Luokkien ja funktioiden toiminnan kuvaaminen on laajemmissa ohjelmistoissa erityisen tärkeää, kun ohjelmointitiimin muut jäsenet käyttävät tekemääsi koodia. **JavaScript Docstrings** on laajennus, jonka avulla voi luoda kuvaukset suhteellisen helposti. Se luo seuraavan pohjan dokumentaatiolle:
+```javascript
+/** 
+* Brief description of the function here.
+* @summary If the description is long, write your summary here. Otherwise, feel free to remove this.
+* @param {ParamDataTypeHere} parameterNameHere - Brief description of the parameter here. Note: For other notations of data types, please refer to JSDocs: DataTypes command.
+* @return {ReturnValueDataTypeHere} Brief description of the returning value here.
+*/
+function name(params) {
 
-
-
+}
+```
 
 
 
