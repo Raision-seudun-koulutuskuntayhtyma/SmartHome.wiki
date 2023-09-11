@@ -168,8 +168,35 @@ async function readText() {
 
     // Tulostetaan teksti konsolille
     console.log(data);
-}
+};
 
 // Kutsutaan asynkronista funktiota
 readText()
 ```
+
+Esimerkin koodi on jo erittäin tiivistä ja aiempaa helppolukuisempaa. Silloin, kun aikaa vieviä operaatioita on useampia, hyöty tulee selvästi näkyviin. Pörssisähkön hintatietojen lukemisessa tehdään kaksi asynkronista operaatiota:
+
+```javascript
+// Set the URL for API endpoint: latest prices at 14.00 EET
+const LATEST_PRICES_ENDPOINT = 'https://api.porssisahko.net/v1/latest-prices.json';
+
+/* Create a promise for reading data from the API in the background
+ and return it as json when ready */
+async function fetchLatestPriceData() {
+    
+    // To get the response it may take a while, so lets wait until all data has arrived
+    const response = await fetch(LATEST_PRICES_ENDPOINT);
+
+    // It may take time to convert it to JSON
+    const json = await response.json()
+    
+    // Return JSON object when all is done
+    return json;
+};
+
+// When promise has been fullfilled log results or when rejected log the error
+fetchLatestPriceData()
+    .then((json) => console.log(json))
+    .catch((err) => console.log(err))
+```
+Jos asynkroninen funktio palauttaa dataa, sitä voidaan käyttää `.then`-metodin avulla. Vastaavasti `fetch()` ja  `.json()` saattavat aiheuttaa virheen, jonka tietoihin päästään `catch(err)`metodin avulla.
