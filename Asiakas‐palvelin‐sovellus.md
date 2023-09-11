@@ -129,5 +129,26 @@ fs.promises.readFile("asyncEsim.txt")
         console.error(error);
     })
 ```
+`.then(function (result)` määrittelee toiminnon onnistuneen tiedoston luvun jälkeen. `catch(function (error)` puolestaan määrittelee toiminnot, jos pyyntöä ei voitu täyttää.
 
+Omia promise-olioita voi luoda tarvittaessa ja niitä voi käyttää myös selaimessa.
+
+```javascript
+
+// Koodi aikaa vievän toiminnon suorittamiseen
+let takesLong = new Promise(function(success, failure) {
+  success(); // toiminnot, kun toiminto onnistuu
+  failure();  // toiminnot virheen sattuessa
+});
+
+// Koodi, joka suoritetaan toiminnon tai virheen jälkeen
+takesLong.then(
+  function(value) { 
+  // Koodi, jolla käsitellään dataa
+ },
+  function(error) {
+ // Koodi, joka suoritetaan virhetilanteessa
+});
+
+```
 ### Async - Await
