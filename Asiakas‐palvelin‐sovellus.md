@@ -106,6 +106,28 @@ function calculateConsumerPrice(retailPrice, tax, cbfunction) {
 calculateConsumerPrice({{retailPrice}}, {{taxMultiplier}}, showPrice);
 </script>
 ```
+Kun käytetään paljon callback-funktioita ja erityisesti sisäkkäisiä callback-funktioita, koodin luettavuus kärsii. Tästä syystä luotiin **Promise**-rakenne helpottamaan koodin kirjoittamista helposti luettavaan muotoon.
+
 ### Promise
+Promise on olio, joka sisältää koodin halutulle operaatiolle ja mahdolliselle virhetilanteelle. Nimensä mukaisesti kyseessä on lupaus tehdä joitain, mikäli pystytään. Annetaan lupaus, joka on alussa kesken (pending), ja jos se pystytään täyttämään (fullfill) siirrytään settled-tilaan ja sen jälkeen suoritetaan halutut toiminnot. Jos pyyntöä ei voi täyttää, tehdään virheenkäsittelyyn liittyvät rutiinit.
+
+Seuraavassa esimerkissä on toteutettu edellisen esimerkin tiedoston luku node.js-palvelimessa promise:n avulla.
+
+```javascript
+// PROMISE-ESIMERKKI
+ 
+// Käytetään File System kirjastoa ja sen promise luokkia
+const fs = require('fs');
+const fsPromises = require('fs').promises;
+ 
+// Käytetään fsPromises modulin funktiota tiedoston lukemiseen
+fs.promises.readFile("asyncEsim.txt")
+    .then(function (result) {
+        console.log(result.toString());
+    })
+    .catch(function (error) {
+        console.error(error);
+    })
+```
 
 ### Async - Await
