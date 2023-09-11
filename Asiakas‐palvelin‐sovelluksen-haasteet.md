@@ -266,6 +266,7 @@ function name(params) {
 
 }
 ```
+![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/0553e617-4363-404e-8d18-694a85c6ff00)
 
 
 
