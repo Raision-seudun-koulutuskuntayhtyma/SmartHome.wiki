@@ -201,7 +201,10 @@ fetchLatestPriceData()
 ```
 Jos asynkroninen funktio palauttaa dataa, sitä voidaan käyttää `.then`-metodin avulla. Vastaavasti `fetch()` ja  `.json()` saattavat aiheuttaa virheen, jonka tietoihin päästään `catch(err)`metodin avulla.
 
-> :warning: JavaScriptin tai oikeammin ECMA Scriptin (ES) eri versioissa käytetään erilaista kirjoitustapaa. Nykyiset versiot pyrkivät lyhentämään koodia jopa luettavuuden kustannuksella. Ulkoisia kirjastoja ja toisten tekemää koodia käytettäessä on tärkeää muistaa yhtenäinen kirjoitusasu ennen koodin luovuttamista asiakkaalle. Esim. nuolifunktioiden ja perinteisen funktiomäärityksen sekakäyttöä kannattaa välttää:
+# Clean code
+Hyvä ohjelmointitapa edellyttää yhtenäistä tyyliä ja riittävää koodin kommentointia. JavaScriptin tai oikeammin **ECMA Scriptin** (ES) eri versioissa käytetään toisistaan poikkeavaa kirjoitustapaa. Nykyiset versiot pyrkivät lyhentämään koodia jopa luettavuuden kustannuksella. Visual Studio Code pyrkii ehdottamaan uudempien kirjoitustapojen käyttöä ja on myös olemassa laajennuksia, jotka osaavat muuttaa koodia ES:n vanhoilta sukupolvilta uudempaan kirjoitusasuun.
+
+> :warning: Ulkoisia kirjastoja ja toisten tekemää koodia käytettäessä on tärkeää muistaa yhtenäinen kirjoitusasu ennen koodin luovuttamista asiakkaalle. Esim. nuolifunktioiden ja perinteisen funktiomäärityksen sekakäyttöä kannattaa välttää:
 
 ```javascript
 
@@ -217,3 +220,17 @@ const error2console =  (text) => {
 
 error2console('Toisaalta paasto tekee hyvää')
 ```
+> :warning: Kaikkien kirjastojen ja node.js versioiden kanssa ei välttämättä voi käyttää uusinta koodia. Internetistä löytyvissä esimerkeissä saattaa myös olla vaatimuksia ulkoisten kirjastojen lataamisesta, vaikka ne saattavat olla sisäänrakennettuja uusimmissa node.js-versioissa. Selainpään koodia kirjoitettaessa kannattaa selvittää, missä selaimissa on tuki halutun kirjaston toiminnoille.
+
+## ESM
+ES-moduulien käyttäminen on yleistynyt huomattavasti. Monissa esimerkeissä `require`-komennon tilalla on muista ohjelmointikielistä tuttu `import`. Sen käyttäminen vaatii kuitenkin, että ESM-tyyppi on määritelty. 
+
+### ES-moduuli selaimessa
+Selaimen JavaScript-tulkille on kerrottava, että kyseessä on ES-moduuli. `.html`- tai `.handlebar`-tiedostossa se tehdään seuraavasti:
+``
+
+
+
+
+
+
