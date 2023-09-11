@@ -47,7 +47,36 @@ Joitakin vuosia sitten vallitsevaksi tavaksi tuli hajauttaa palvelinsovellus use
 Nykyisessä Node.js-versiossa on osittainen säikeistyksen tuki **worker threads** paljon prosessoritehoa vaativien tehtävien hoitamiseen. Säikeistystavasta ei juurikaan ole apua aikaa vievissä I/O operaatioissa, kuten tietovarastojen lukemisessa. Tästä syystä sovellukseen ei ole tarkoitus rakentaa säikeistystä, vaan käytämme perinteistä asynkronisia operaatioita I/O-toiminnoissa.
 
 ### Callback-funktiot
-Nimensä mukaisesti kysymyksessä on funktio, joka argumentikseen toisen funktion. Tämä on perinteinen (vanhakantainen tapa), seuraavassa esimerkissä määritellään kaksi funktiota, joista ensimmäistä käytetään toisen funktion argumenttina:
+Nimensä mukaisesti kysymyksessä on funktio, joka argumentikseen toisen funktion. Tämä on perinteinen (vanhakantainen tapa), seuraavassa esimerkissä on kaksi erilaista tapaa lukea tiedosto levyltä. Synkronisessa tiedoston luvussa ohjelman suoritus ei etene ennen kuin I/O-operaatio on päättynyt. Callback-funktion avulla toteutetussa asynkronisessa luvussa ohjelman suoritus jatkuu ja tiedoston tiedot näkyvät myöhemmin.
+
+```javascript
+// CALLBACK-ESIMERKKI
+
+// Käytetään File System -kirjastoa I/O-operaatiohin
+const fs = require('fs');
+
+// Synkroninen tiedoston luku, vaihe 1
+const dataA = fs.readFileSync('asyncEsim.txt');
+//
+console.log(dataA.toString());
+
+// Vaihe 2 tehdään kun edellien vaihe on päättynyt
+console.log('Tämä on vaihe 2');
+
+// Asynkroninen tiedoston luku, vaihe 3
+fs.readFile('asyncEsim.txt', function (err, data) {
+    if (err) { 
+        console.error(err) }
+    else {
+        console.log(data.toString())
+    } 
+})
+
+// Vaihe 4 tehdään ennen kuin vaihe 3 on valmistunut
+console.log('Tämä on vaihe 4')
+
+
+```
 ### Promise
 
 ### Async - Await
