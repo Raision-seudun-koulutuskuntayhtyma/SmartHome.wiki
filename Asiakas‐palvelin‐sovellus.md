@@ -227,7 +227,33 @@ ES-moduulien käyttäminen on yleistynyt huomattavasti. Monissa esimerkeissä `r
 
 ### ES-moduuli selaimessa
 Selaimen JavaScript-tulkille on kerrottava, että kyseessä on ES-moduuli. `.html`- tai `.handlebar`-tiedostossa se tehdään seuraavasti:
-``
+
+```html
+  <script type="module">
+    import { moduleA } from "https://jsmodules.raseko.fi/moduleA";
+    import { moduleB} from "./moduleB";
+  </script>
+```
+Lataus voidaan myös tehdä välillisesti JavaScript-tiedoston kautta siten, että sivulla viitataan ensin `.js`-tiedostoon:
+
+```html
+<script type="module" src="main.js"></script>
+```
+`main.js` tiedosto sijoitetaan palvelimen `public`-hakemistoon ja sen sisältö on seuraava:
+
+```javascript
+import { moduleA } from "https://jsmodules.raseko.fi/moduleA";
+import { moduleB} from "./moduleB";
+```
+
+Node.js-sovelluksessa `package.json`-tiedostoon lisätään
+```json
+{
+    "type": "module"
+}
+```
+
+
 
 
 
