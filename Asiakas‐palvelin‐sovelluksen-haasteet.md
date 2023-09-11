@@ -225,7 +225,7 @@ error2console('Toisaalta paasto tekee hyvää')
 ## ESM
 ES-moduulien käyttäminen on yleistynyt huomattavasti. Monissa esimerkeissä `require`-komennon tilalla on muista ohjelmointikielistä tuttu `import`. Sen käyttäminen vaatii kuitenkin, että ESM-tyyppi on määritelty. 
 
-### ES-moduuli selaimessa
+### ES-moduuli sovelluksessa
 Selaimen JavaScript-tulkille on kerrottava, että kyseessä on ES-moduuli. `.html`- tai `.handlebar`-tiedostossa se tehdään seuraavasti:
 
 ```html
