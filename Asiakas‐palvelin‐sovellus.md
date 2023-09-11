@@ -152,3 +152,24 @@ takesLong.then(
 
 ```
 ### Async - Await
+JavaScriptin koodin kirjoittamista on pyritty parantamaan uusien versioiden myötä. Seuraavassa esimerkissä on aikaisempi tiedoston luontioperaatio:
+
+```javascript
+// ASYNC-AWAIT ESIMERKKI
+
+// Käytetään fsPromises modulin funktiota tiedoston lukemiseen
+const fsPromises = require('fs').promises;
+
+// Määritellään asynkroninen funktio
+async function readText() {
+
+    // Odotetaan tiedoston lukemisen päättymistä ja tallennetaan tulos
+    const data = await fsPromises.readFile("asyncEsim.txt", "utf8");
+
+    // Tulostetaan teksti konsolille
+    console.log(data);
+}
+
+// Kutsutaan asynkronista funktiota
+readText()
+```
