@@ -79,7 +79,7 @@ console.log('Tämä on vaihe 4')
 
 Callback-funktioita voi käyttää myös selaimen JavaScript-koodissa. Seuraavassa esimerkissä sivun dynaamisen sisällön muodostamisessa käytetään funktiota, joka saa argumentikseen toisen funktion:
 
-```html
+```handlebars
 <h1>Kuluttajahinta euroina</h1>
 <h2>Tukkuhinta on nyt {{retailPrice}} euroa.</h2>
 
