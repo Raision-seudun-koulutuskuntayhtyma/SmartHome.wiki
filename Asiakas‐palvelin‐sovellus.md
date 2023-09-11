@@ -116,12 +116,12 @@ Seuraavassa esimerkissä on toteutettu edellisen esimerkin tiedoston luku node.j
 ```javascript
 // PROMISE-ESIMERKKI
  
-// Käytetään File System kirjastoa ja sen promise luokkia
-const fs = require('fs');
-const fsPromises = require('fs').promises;
+// Käytetään File System kirjastoa ja sen promise-työkaluja
+// const fs = require('fs'); // Koko kirjastoa ei tarvita, mikäli käytetään pelkästään promise-metodeja
+const fsPromises = require('fs').promises; // 
  
 // Käytetään fsPromises modulin funktiota tiedoston lukemiseen
-fs.promises.readFile("asyncEsim.txt")
+fsPromises.readFile("asyncEsim.txt")
     .then(function (result) {
         console.log(result.toString());
     })
