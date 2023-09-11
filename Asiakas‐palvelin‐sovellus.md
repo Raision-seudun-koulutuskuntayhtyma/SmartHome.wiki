@@ -200,3 +200,20 @@ fetchLatestPriceData()
     .catch((err) => console.log(err))
 ```
 Jos asynkroninen funktio palauttaa dataa, sitä voidaan käyttää `.then`-metodin avulla. Vastaavasti `fetch()` ja  `.json()` saattavat aiheuttaa virheen, jonka tietoihin päästään `catch(err)`metodin avulla.
+
+> :warning: JavaScriptin tai oikeammin ECMA Scriptin (ES) eri versioissa käytetään erilaista kirjoitustapaa. Nykyiset versiot pyrkivät lyhentämään koodia jopa luettavuuden kustannuksella. Ulkoisia kirjastoja ja toisten tekemää koodia käytettäessä on tärkeää muistaa yhtenäinen kirjoitusasu ennen koodin luovuttamista asiakkaalle. Esim. nuolifunktioiden ja perinteisen funktiomäärityksen sekakäyttöä kannattaa välttää:
+
+```javascript
+
+function echo2console(text) {
+    console.log(text);
+};
+
+echo2console('Tarttis varmaan mennä syömään');
+
+const error2console =  (text) => {
+    console.error(text);
+};
+
+error2console('Toisaalta paasto tekee hyvää')
+```
