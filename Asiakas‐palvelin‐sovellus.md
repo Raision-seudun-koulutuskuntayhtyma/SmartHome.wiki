@@ -75,7 +75,36 @@ fs.readFile('asyncEsim.txt', function (err, data) {
 // Vaihe 4 tehdään ennen kuin vaihe 3 on valmistunut
 console.log('Tämä on vaihe 4')
 
+```
 
+Callback-funktioita voi käyttää myös selaimen JavaScript-koodissa. Seuraavassa esimerkissä sivun dynaamisen sisällön muodostamisessa käytetään funktiota, joka saa argumentikseen toisen funktion:
+
+```html
+<h1>Kuluttajahinta euroina</h1>
+<h2>Tukkuhinta on nyt {{retailPrice}} euroa.</h2>
+
+<p>Kuluttajahinta lasketaan tukkuhinnasta ja siihen lisätään ALV:</p>
+<h2 id="cPrice"></h2>
+
+{{!-- Seuraava skritpit päivittää cPrice-elementin callback funktiota käyttämällä --}}
+<script>
+
+// Tämä funktio muuttaa cPrice-elementin tekstiä 
+function showPrice(calculatedPrice) {
+  document.getElementById("cPrice").innerHTML = calculatedPrice;
+}
+
+/* Tämä funktio laskee tukkuhinnasta kuluttajahinnan (ei sisällä sähkönmyyjän palkkiota)
+funktio saa argumentikseen toisen funktion (cbfuction) jota se käyttää tuloksen esittämiseen */
+
+function calculateConsumerPrice(retailPrice, tax, cbfunction) {
+  let price = retailPrice*tax
+  cbfunction(price);
+}
+
+// Varsinaisessa funktiokutsussa ei käytetä callback-funktion showPrice sulkeita!
+calculateConsumerPrice({{retailPrice}}, {{taxMultiplier}}, showPrice);
+</script>
 ```
 ### Promise
 
