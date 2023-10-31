@@ -3,10 +3,10 @@
 
 Koko nimi | Ryhmä | Repositorion URL | Tiiminvetäjä | Discord-linkki
 -- | -- | -- | -- | --
-Cecilia   Hansumäe | 1 |   | x | https://discord.gg/FSM5GuAs
-Maria Rantanen | 1 |   |  
-Sonja   Hälikkä | 1 |   |  
-Antti Kaski | 1 |   |  
+Cecilia   Hansumäe | 4 |   | x | https://discord.gg/FSM5GuAs
+Maria Rantanen | 4 |   |  
+Sonja   Hälikkä | 4 |   |  
+Antti Kaski | 4 |   |  
 Karoliina   Bollström | 3 | https://github.com/KaroliinaaB/Team2HomeApp | x | https://discord.gg/3qjaxdfE
 Petteri Rauhala | 3 |   |  
 Dildora   Babaerova | 3 |   |   
