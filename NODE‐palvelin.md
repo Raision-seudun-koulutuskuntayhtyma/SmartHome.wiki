@@ -197,4 +197,4 @@ Taulukkoon tallennetut tiedot ilman erillisiä css-määrityksiä näyttävät s
 
 ![image](https://github.com/Raision-seudun-koulutuskuntayhtyma/SmartHome/assets/24242044/e1d9a4e5-e961-4462-bc17-47ca61c6b07f)
 
-
+#
